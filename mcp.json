@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "complydog": {
+      "url": "https://api.complydog.com/mcp"
+    }
+  }
+}
